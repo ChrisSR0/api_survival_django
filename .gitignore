@@ -1,0 +1,19 @@
+# Base de datos local — no se sube, cada quien tiene la suya
+db.sqlite3
+
+# Caché de Python — se genera automáticamente
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+venv/
+env/
+.env
+
+# VS Code
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
